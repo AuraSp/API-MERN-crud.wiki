@@ -25,4 +25,4 @@
 ### How This API Can Be Used?
 <p>For test purpose, most common CRUD operations executes <b>(CREATE, READ ALL ,READ BY ID, UPDATE, DELETE)</b>. It can send or request data from <b>MONGODB</b> database</p>
 
-Check for [Requirements]() and (How to run it)[]
+Check for [Requirements](https://github.com/AuraSp/API-MERN-crud/wiki/Requirements) and (How to run it)[]
